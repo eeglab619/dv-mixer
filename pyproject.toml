@@ -1,0 +1,14 @@
+[project]
+name = "dv-mixer"
+version = "0.1.0"
+description = "Dual-view mixing for zero-calibration cross-subject SSVEP decoding"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy>=1.24,<3",
+    "scipy>=1.10,<2",
+    "torch==2.7.1",
+]
+
+[tool.uv]
+package = false
